@@ -1,0 +1,396 @@
+.cadre {
+    border: 4px solid black;
+    width: 320px;
+    height: 320px;
+}
+
+.c1,
+.c2,
+.c3,
+.c4,
+.c5,
+.c6,
+.c7,
+.c8,
+.c10,
+.c11,
+.c14,
+.c15,
+.c16,
+.c20,
+.c23,
+.c24,
+.c25,
+.c26,
+.c32,
+.c33,
+.c34,
+.c40,
+.c44,
+.c47,
+.c48,
+.c50,
+.c51,
+.c54,
+.c55,
+.c56,
+.c57,
+.c58,
+.c59,
+.c60,
+.c61,
+.c62,
+.c63,
+.c64 {
+    background-color: #0773f7;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+}
+
+.c9,
+.c12,
+.c13,
+.c17,
+.c18,
+.c19,
+.c21,
+.c22,
+.c27,
+.c28,
+.c29,
+.c30,
+.c31,
+.c35,
+.c36,
+.c37,
+.c38,
+.c39,
+.c41,
+.c42,
+.c43,
+.c45,
+.c46,
+.c49,
+.c52,
+.c53 {
+    background-color: #eaf707;
+    width: 40px;
+    height: 40px;
+    position: absolute;
+}
+
+.c2 {
+    left: 12px;
+    top: 52px;
+}
+
+.c3 {
+    left: 12px;
+    top: 92px;
+}
+
+.c4 {
+    left: 12px;
+    top: 132px;
+}
+
+.c5 {
+    left: 12px;
+    top: 172px;
+}
+
+.c6 {
+    left: 12px;
+    top: 212px;
+}
+
+.c7 {
+    left: 12px;
+    top: 252px;
+}
+
+.c8 {
+    left: 12px;
+    top: 292px;
+}
+
+.c9 {
+    left: 52px;
+    top: 12px;
+}
+
+.c10 {
+    left: 52px;
+    top: 52px;
+}
+
+.c11 {
+    left: 52px;
+    top: 92px;
+}
+
+.c12 {
+    left: 52px;
+    top: 132px;
+}
+
+.c13 {
+    left: 52px;
+    top: 172px;
+}
+
+.c14 {
+    left: 52px;
+    top: 212px;
+}
+
+.c15 {
+    left: 52px;
+    top: 252px;
+}
+
+.c16 {
+    left: 52px;
+    top: 292px;
+}
+
+.c17 {
+    left: 92px;
+    top: 12px;
+}
+
+.c18 {
+    left: 92px;
+    top: 52px;
+}
+
+.c19 {
+    left: 92px;
+    top: 92px;
+}
+
+.c20 {
+    left: 92px;
+    top: 132px;
+}
+
+.c21 {
+    left: 92px;
+    top: 172px;
+}
+
+.c22 {
+    left: 92px;
+    top: 212px;
+}
+
+.c23 {
+    left: 92px;
+    top: 252px;
+}
+
+.c24 {
+    left: 92px;
+    top: 292px;
+}
+
+.c25 {
+    left: 132px;
+    top: 12px;
+}
+
+.c26 {
+    left: 132px;
+    top: 52px;
+}
+
+.c27 {
+    left: 132px;
+    top: 92px;
+}
+
+.c28 {
+    left: 132px;
+    top: 132px;
+}
+
+.c29 {
+    left: 132px;
+    top: 172px;
+}
+
+.c30 {
+    left: 132px;
+    top: 212px;
+}
+
+.c31 {
+    left: 132px;
+    top: 252px;
+}
+
+.c32 {
+    left: 132px;
+    top: 292px;
+}
+
+.c33 {
+    left: 172px;
+    top: 12px;
+}
+
+.c34 {
+    left: 172px;
+    top: 52px;
+}
+
+.c35 {
+    left: 172px;
+    top: 92px;
+}
+
+.c36 {
+    left: 172px;
+    top: 132px;
+}
+
+.c37 {
+    left: 172px;
+    top: 172px;
+}
+
+.c38 {
+    left: 172px;
+    top: 212px;
+}
+
+.c39 {
+    left: 172px;
+    top: 252px;
+}
+
+.c40 {
+    left: 172px;
+    top: 292px;
+}
+
+.c41 {
+    left: 212px;
+    top: 12px;
+}
+
+.c42 {
+    left: 212px;
+    top: 52px;
+}
+
+.c43 {
+    left: 212px;
+    top: 92px;
+}
+
+.c44 {
+    left: 212px;
+    top: 132px;
+}
+
+.c45 {
+    left: 212px;
+    top: 172px;
+}
+
+.c46 {
+    left: 212px;
+    top: 212px;
+}
+
+.c47 {
+    left: 212px;
+    top: 252px;
+}
+
+.c48 {
+    left: 212px;
+    top: 292px;
+}
+
+.c49 {
+    left: 252px;
+    top: 12px;
+}
+
+.c50 {
+    left: 252px;
+    top: 52px;
+}
+
+.c51 {
+    left: 252px;
+    top: 92px;
+}
+
+.c52 {
+    left: 252px;
+    top: 132px;
+}
+
+.c53 {
+    left: 252px;
+    top: 172px;
+}
+
+.c54 {
+    left: 252px;
+    top: 212px;
+}
+
+.c55 {
+    left: 252px;
+    top: 252px;
+}
+
+.c56 {
+    left: 252px;
+    top: 292px;
+}
+
+.c57 {
+    left: 292px;
+    top: 12px;
+}
+
+.c58 {
+    left: 292px;
+    top: 52px;
+}
+
+.c59 {
+    left: 292px;
+    top: 92px;
+}
+
+.c60 {
+    left: 292px;
+    top: 132px;
+}
+
+.c61 {
+    left: 292px;
+    top: 172px;
+}
+
+.c62 {
+    left: 292px;
+    top: 212px;
+}
+
+.c63 {
+    left: 292px;
+    top: 252px;
+}
+
+.c64 {
+    left: 292px;
+    top: 292px;
+}
